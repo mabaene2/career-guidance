@@ -1,70 +1,173 @@
-# Getting Started with Create React App
+# Career Guidance and Employment Integration Platform
 
-This project was bootstrapped with [Create React App](https://github.com/facebook/create-react-app).
+A comprehensive web application designed to assist high school students in Lesotho with discovering higher learning institutions, applying for courses, and facilitating career placement upon graduation. The platform supports multiple user roles: Admin, Institute, Student, and Company.
+
+## Features
+
+### Admin Module
+- Login and manage higher learning institutions
+- Add/manage faculties and courses
+- Publish admissions and monitor users
+- Manage registered companies
+- View system reports
+
+### Institute Module
+- Register/login with email verification
+- Manage faculties and courses
+- View student applications
+- Publish admissions and manage student status
+- Update institution profile
+
+### Student Module
+- Register/login with email verification
+- Apply for up to two courses per institution
+- View admissions results
+- Upload transcripts and certificates
+- Apply for job postings
+- Receive job notifications
+
+### Company Module
+- Register/login with email verification
+- Post job opportunities
+- View filtered qualified applicants
+- Update company profile
+
+## Tech Stack
+
+- **Frontend:** React.js
+- **Backend:** Node.js with Express
+- **Database:** Firebase Firestore
+- **Authentication:** Firebase Auth with JWT
+- **Hosting:** Cloud platform (AWS/Firebase/Vercel)
+- **Version Control:** GitHub
+
+## Project Structure
+
+```
+career-guidance/
+├── backend/
+│   ├── config/
+│   ├── controllers/
+│   ├── middleware/
+│   ├── routes/
+│   ├── utils/
+│   ├── server.js
+│   ├── package.json
+│   └── .env
+├── src/
+│   ├── components/
+│   │   ├── Admin/
+│   │   ├── Institute/
+│   │   ├── Student/
+│   │   ├── Company/
+│   │   └── Shared/
+│   ├── pages/
+│   ├── context/
+│   ├── utils/
+│   ├── hooks/
+│   └── App.js
+├── public/
+├── package.json
+├── README.md
+└── .gitignore
+```
+
+## Setup Instructions
+
+### Prerequisites
+- Node.js (v16 or higher)
+- npm or yarn
+- Firebase project
+
+### 1. Clone the Repository
+```bash
+git clone <repository-url>
+cd career-guidance
+```
+
+### 2. Firebase Setup
+1. Create a new Firebase project at [Firebase Console](https://console.firebase.google.com/)
+2. Enable Firestore Database
+3. Enable Authentication with Email/Password
+4. Enable Storage for file uploads
+5. Generate a service account key (for backend)
+6. Get your Firebase config (for frontend)
+
+### 3. Backend Setup
+```bash
+cd backend
+npm install
+```
+
+Create a `.env` file in the backend directory:
+```
+PORT=5000
+FIREBASE_PROJECT_ID=your-project-id
+FIREBASE_PRIVATE_KEY=your-private-key
+FIREBASE_CLIENT_EMAIL=your-client-email
+JWT_SECRET=your-jwt-secret
+EMAIL_USER=your-email@gmail.com
+EMAIL_PASS=your-email-password
+```
+
+Run the backend:
+```bash
+npm start
+```
+
+### 4. Frontend Setup
+```bash
+cd ..
+npm install
+```
+
+Create a `.env` file in the root directory:
+```
+REACT_APP_FIREBASE_API_KEY=your-api-key
+REACT_APP_FIREBASE_AUTH_DOMAIN=your-auth-domain
+REACT_APP_FIREBASE_PROJECT_ID=your-project-id
+REACT_APP_FIREBASE_STORAGE_BUCKET=your-storage-bucket
+REACT_APP_FIREBASE_MESSAGING_SENDER_ID=your-sender-id
+REACT_APP_FIREBASE_APP_ID=your-app-id
+REACT_APP_API_BASE_URL=http://localhost:5000/api
+```
+
+Run the frontend:
+```bash
+npm start
+```
+
+### 5. Access the Application
+- Frontend: http://localhost:3000
+- Backend API: http://localhost:5000
 
 ## Available Scripts
 
-In the project directory, you can run:
+### Frontend
+- `npm start` - Runs the app in development mode
+- `npm test` - Launches the test runner
+- `npm run build` - Builds the app for production
+- `npm run eject` - Ejects from Create React App
 
-### `npm start`
+### Backend
+- `npm start` - Starts the server
+- `npm run dev` - Starts the server with nodemon (if installed)
 
-Runs the app in the development mode.\
-Open [http://localhost:3000](http://localhost:3000) to view it in your browser.
+## Deployment
 
-The page will reload when you make changes.\
-You may also see any lint errors in the console.
+1. Build the frontend: `npm run build`
+2. Deploy backend to your cloud platform (e.g., AWS, Heroku)
+3. Deploy frontend to Firebase Hosting, Vercel, or Netlify
+4. Update environment variables for production
 
-### `npm test`
+## Contributing
 
-Launches the test runner in the interactive watch mode.\
-See the section about [running tests](https://facebook.github.io/create-react-app/docs/running-tests) for more information.
+1. Fork the repository
+2. Create a feature branch
+3. Commit your changes
+4. Push to the branch
+5. Create a Pull Request
 
-### `npm run build`
+## License
 
-Builds the app for production to the `build` folder.\
-It correctly bundles React in production mode and optimizes the build for the best performance.
-
-The build is minified and the filenames include the hashes.\
-Your app is ready to be deployed!
-
-See the section about [deployment](https://facebook.github.io/create-react-app/docs/deployment) for more information.
-
-### `npm run eject`
-
-**Note: this is a one-way operation. Once you `eject`, you can't go back!**
-
-If you aren't satisfied with the build tool and configuration choices, you can `eject` at any time. This command will remove the single build dependency from your project.
-
-Instead, it will copy all the configuration files and the transitive dependencies (webpack, Babel, ESLint, etc) right into your project so you have full control over them. All of the commands except `eject` will still work, but they will point to the copied scripts so you can tweak them. At this point you're on your own.
-
-You don't have to ever use `eject`. The curated feature set is suitable for small and middle deployments, and you shouldn't feel obligated to use this feature. However we understand that this tool wouldn't be useful if you couldn't customize it when you are ready for it.
-
-## Learn More
-
-You can learn more in the [Create React App documentation](https://facebook.github.io/create-react-app/docs/getting-started).
-
-To learn React, check out the [React documentation](https://reactjs.org/).
-
-### Code Splitting
-
-This section has moved here: [https://facebook.github.io/create-react-app/docs/code-splitting](https://facebook.github.io/create-react-app/docs/code-splitting)
-
-### Analyzing the Bundle Size
-
-This section has moved here: [https://facebook.github.io/create-react-app/docs/analyzing-the-bundle-size](https://facebook.github.io/create-react-app/docs/analyzing-the-bundle-size)
-
-### Making a Progressive Web App
-
-This section has moved here: [https://facebook.github.io/create-react-app/docs/making-a-progressive-web-app](https://facebook.github.io/create-react-app/docs/making-a-progressive-web-app)
-
-### Advanced Configuration
-
-This section has moved here: [https://facebook.github.io/create-react-app/docs/advanced-configuration](https://facebook.github.io/create-react-app/docs/advanced-configuration)
-
-### Deployment
-
-This section has moved here: [https://facebook.github.io/create-react-app/docs/deployment](https://facebook.github.io/create-react-app/docs/deployment)
-
-### `npm run build` fails to minify
-
-This section has moved here: [https://facebook.github.io/create-react-app/docs/troubleshooting#npm-run-build-fails-to-minify](https://facebook.github.io/create-react-app/docs/troubleshooting#npm-run-build-fails-to-minify)
+This project is licensed under the MIT License.

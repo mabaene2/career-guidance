@@ -1,0 +1,11 @@
+Leseli's Transcript
+Student Name: Leseli Sehlabo
+Student ID: 901019120
+Program: Bachelor of Science in IT
+Institution: dnd high school
+Course	Grade	Credits
+Economics	A	4
+biology	B+	3
+Accounting	C	2
+English	A+	5
+Maths	A	4

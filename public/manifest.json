@@ -1,6 +1,7 @@
 {
-  "short_name": "React App",
-  "name": "Create React App Sample",
+  "short_name": "Career Guidance",
+  "name": "Career Guidance Platform",
+  "description": "A comprehensive platform connecting students, institutions, and companies for career development and job opportunities",
   "icons": [
     {
       "src": "favicon.ico",
@@ -18,8 +19,11 @@
       "sizes": "512x512"
     }
   ],
-  "start_url": ".",
+  "start_url": "/",
   "display": "standalone",
-  "theme_color": "#000000",
-  "background_color": "#ffffff"
+  "theme_color": "#1976d2",
+  "background_color": "#ffffff",
+  "categories": ["education", "productivity", "business"],
+  "lang": "en-US",
+  "orientation": "portrait-primary"
 }
